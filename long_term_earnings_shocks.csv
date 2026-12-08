@@ -1,2 +1,1 @@
-﻿run_date,rank,ticker,name,close,change_20d_pct,volume_ratio_20,close_vs_ma25_pct,close_vs_ma75_pct,close_vs_ma200_pct,market_cap_billion,sector,industry,sector_stars,sector_avg_return_40d,stock_return_vs_sector,next_earnings_date,earnings_risk_level
-2026-12-03,1,3563.T,ＦＯＯＤ　＆　ＬＩＦＥ　ＣＯＭＰＡＮＩＥＳ,5624.0,-1.333,2.192,-4.875,-0.302,7.864,1290.891,Consumer Cyclical,Restaurants,★★★☆☆,0.0,2.85,2027-02-05,🟢 低
+﻿run_date,rank,ticker,name
