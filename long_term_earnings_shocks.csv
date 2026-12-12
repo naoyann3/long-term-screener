@@ -1,1 +1,3 @@
-﻿run_date,rank,ticker,name
+﻿run_date,rank,ticker,name,close,change_20d_pct,volume_ratio_20,close_vs_ma25_pct,close_vs_ma75_pct,close_vs_ma200_pct,market_cap_billion,sector,industry,sector_stars,sector_avg_return_40d,stock_return_vs_sector,next_earnings_date,earnings_risk_level
+2026-12-11,1,3399.T,丸千代山岡家,5100.0,-13.706,1.823,-7.602,8.014,30.41,100.468,Consumer Cyclical,Restaurants,★★★☆☆,0.0,8.63,EARNINGS_UNKNOWN,⚪ 決算日不明
+2026-12-11,2,4088.T,エア・ウォーター,2771.0,-3.617,3.86,-9.115,-3.803,8.987,635.091,Industrials,Conglomerates,★★★☆☆,0.0,1.21,2027-02-03,🟢 低
